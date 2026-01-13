@@ -1,0 +1,7 @@
+{
+  "name": "Viana Explore: Roteiro Interativo",
+  "description": "Uma plataforma multimédia interativa para explorar os pontos turísticos, culturais e gastronómicos do município de Viana, Luanda.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
